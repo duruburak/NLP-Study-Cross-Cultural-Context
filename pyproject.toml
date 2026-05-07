@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cross-cultural-concept-nlp"
+version = "0.1.0"
+description = "NLP project for analyzing cross-cultural concepts like love, freedom, and time"
+authors = [
+    {name = "Burak Duru", email = "duruburak.tr@gmail.com"},
+]
+dependencies = [
+    "pandas>=2.2",
+    "matplotlib>=3.9",
+    "requests>=2.32",
+]
+requires-python = ">=3.8"
+
+[tool.setuptools]
+packages = ["src"]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "jupyter",
+]
+
+[project.scripts]
+analyze = "src.analyze:main"

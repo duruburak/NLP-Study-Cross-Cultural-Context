@@ -1,0 +1,6 @@
+pandas>=2.2
+matplotlib>=3.9
+requests>=2.32
+pytest>=7.0
+jupyter>=1.0
+tabulate>=0.9

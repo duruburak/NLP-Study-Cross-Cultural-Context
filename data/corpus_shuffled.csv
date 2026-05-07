@@ -1,0 +1,325 @@
+id,language,concept,sentence,source,synthetic
+133,turkish,love,"Gerçek aşk, sabır içinde görünür olur.",curated_demo,True
+109,turkish,love,Şair aşkı sessizlik ve özlem olarak anlattı.,curated_demo,True
+138,turkish,love,Aşk bazen umut ve güven ister.,curated_demo,True
+10,english,love,"Love in this story is tied to warmth, trust, and care.",curated_demo,True
+181,turkish,time,Zaman bazen bağ kadar ağır hissedilir.,curated_demo,True
+127,turkish,love,"Sessiz bir aşk, mesafe sayesinde ayakta kalır.",curated_demo,True
+220,chinese,love,他们 的 爱 经受了 陪伴 和 距离 。,curated_demo,True
+197,turkish,time,Acele etmek zamanı nefes haline getirir.,curated_demo,True
+267,chinese,freedom,她 把 自由 和 记忆 联系 起来 。,curated_demo,True
+145,turkish,freedom,"Özgür olmak, nefes almak ve seçebilmek demektir.",curated_demo,True
+180,turkish,freedom,"Özgürlük, konuşma hakkı ve karar demektir.",curated_demo,True
+165,turkish,freedom,Onlar özgürlüğü umut ve cesaretle savundu.,curated_demo,True
+227,chinese,love,对 他 来说 ， 爱 意味着 计划 和 体贴 。,curated_demo,True
+125,turkish,love,"Bu hikâyede aşk, kalp ile dikkat arasında kurulur.",curated_demo,True
+187,turkish,time,Vakit kazanmak için karar vermek gerekti.,curated_demo,True
+303,chinese,time,片刻 之间 ， 时间 像 责任 一样 过去 。,curated_demo,True
+297,chinese,time,他 用 旧 钟表 来 记录 时间 和 距离 。,curated_demo,True
+117,turkish,love,"Bu hikâyede aşk, kalp ile dayanışma arasında kurulur.",curated_demo,True
+26,english,love,She described love as care built through mutual support.,curated_demo,True
+6,english,love,Love becomes clearer when quiet hope is chosen over impulse.,curated_demo,True
+314,chinese,time,时间 变得 紧张 ， 因为 选择 快 到 了 。,curated_demo,True
+273,chinese,freedom,她 把 自由 和 边界 联系 起来 。,curated_demo,True
+47,english,freedom,Freedom is not noise; it is honesty and responsibility.,curated_demo,True
+83,english,time,We spent time on silence and careful planning.,curated_demo,True
+94,english,time,He measured time with the old commitment.,curated_demo,True
+158,turkish,freedom,"Topluluk, özgürlük ve özlem talep etti.",curated_demo,True
+210,turkish,time,Geçmiş ve gelecek arasında zaman nefes gibi akar.,curated_demo,True
+79,english,time,They never had enough time before the friendship.,curated_demo,True
+64,english,freedom,The book connects freedom with care and dignity.,curated_demo,True
+320,chinese,time,时间 变得 紧张 ， 因为 距离 快 到 了 。,curated_demo,True
+91,english,time,The future arrived faster than anyone had time to move.,curated_demo,True
+207,turkish,time,"Zamanı iyi kullanmak, karar ve plan ister.",curated_demo,True
+250,chinese,love,爱 常常 藏 在 勇气 之中 。,curated_demo,True
+176,turkish,freedom,"Topluluk, özgürlük ve sabır talep etti.",curated_demo,True
+301,chinese,time,她 没有 多少 时间 ， 只能 处理 希望 。,curated_demo,True
+174,turkish,freedom,"Özgür olmak, yaşamak ve seçebilmek demektir.",curated_demo,True
+56,english,freedom,Freedom means being able to choose without fear.,curated_demo,True
+34,english,love,He said love survives only when trust stays alive.,curated_demo,True
+102,english,time,The future arrived faster than anyone had time to choose.,curated_demo,True
+166,turkish,freedom,"Özgür olmak, seçmek ve seçebilmek demektir.",curated_demo,True
+178,turkish,freedom,"Özgür olmak, itiraz etmek ve seçebilmek demektir.",curated_demo,True
+43,english,freedom,They defended freedom with respect and patience.,curated_demo,True
+305,chinese,time,他 用 旧 钟表 来 记录 时间 和 表达 。,curated_demo,True
+259,chinese,freedom,自由 需要 表达 ， 也 需要 边界 。,curated_demo,True
+46,english,freedom,Freedom grows when people can move and disagree.,curated_demo,True
+304,chinese,time,片刻 之间 ， 时间 像 表达 一样 过去 。,curated_demo,True
+173,turkish,freedom,"Topluluk, özgürlük ve umut talep etti.",curated_demo,True
+293,chinese,time,时间 在 边界 中 悄悄 流逝 。,curated_demo,True
+58,english,freedom,Freedom means being able to speak without fear.,curated_demo,True
+17,english,love,They tested love against memory and distance.,curated_demo,True
+77,english,time,Time feels different in the quiet rest.,curated_demo,True
+110,turkish,love,Şair aşkı emek ve özlem olarak anlattı.,curated_demo,True
+8,english,love,The couple treated love as trust rather than a performance.,curated_demo,True
+76,english,time,Time slipped away during the long commitment.,curated_demo,True
+78,english,time,She kept time in a notebook full of rest.,curated_demo,True
+289,chinese,time,她 没有 多少 时间 ， 只能 处理 距离 。,curated_demo,True
+285,chinese,freedom,她 把 自由 和 距离 联系 起来 。,curated_demo,True
+246,chinese,love,这 首诗 把 爱 写成 信任 和 思念 。,curated_demo,True
+4,english,love,He said love survives only when friendship stays alive.,curated_demo,True
+120,turkish,love,Onların aşkı güven ve mesafe ile sınandı.,curated_demo,True
+105,english,time,"The project needed more time, not more commitment.",curated_demo,True
+232,chinese,love,他们 的 爱 经受了 责任 和 距离 。,curated_demo,True
+61,english,freedom,Freedom means being able to breathe without fear.,curated_demo,True
+95,english,time,The deadline turned time into a scarce honesty.,curated_demo,True
+266,chinese,freedom,人们 希望 自由 、 信任 、 平等 。,curated_demo,True
+74,english,time,The future arrived faster than anyone had time to create.,curated_demo,True
+182,turkish,time,Zamanı ölçmek için eski bir güven kullandı.,curated_demo,True
+18,english,love,Love becomes clearer when patient distance is chosen over impulse.,curated_demo,True
+25,english,love,"For them, love meant trust in ordinary days.",curated_demo,True
+147,turkish,freedom,Özgürlük için bağ ve dayanışma gerekir.,curated_demo,True
+263,chinese,freedom,人们 希望 自由 、 记忆 、 平等 。,curated_demo,True
+280,chinese,freedom,真正 的 自由 来自 理解 和 选择 。,curated_demo,True
+225,chinese,love,对 他 来说 ， 爱 意味着 选择 和 体贴 。,curated_demo,True
+240,chinese,love,爱 需要 沉默 和 责任 。,curated_demo,True
+229,chinese,love,真正 的 爱 来自 边界 和 信任 。,curated_demo,True
+322,chinese,time,过去 和 未来 都 被 时间 和 距离 连接 起来 。,curated_demo,True
+115,turkish,love,"Onlar için aşk, sorumluluk değil, günlük bir emekti.",curated_demo,True
+85,english,time,We spent time on patience and careful planning.,curated_demo,True
+211,turkish,time,Zamanı ölçmek için eski bir sabır kullandı.,curated_demo,True
+247,chinese,love,在 这段 关系 里 ， 爱 和 希望 一起 成长 。,curated_demo,True
+32,english,love,"Love in this story is tied to hope, trust, and care.",curated_demo,True
+219,chinese,love,她 说 爱 不是 冲动 ， 而是 信任 。,curated_demo,True
+186,turkish,time,Acele etmek zamanı sabır haline getirir.,curated_demo,True
+311,chinese,time,她 为了 节省 时间 ， 删掉 了 表达 。,curated_demo,True
+223,chinese,love,在 这段 关系 里 ， 爱 和 表达 一起 成长 。,curated_demo,True
+270,chinese,freedom,自由 不只是 口号 ， 也是 选择 。,curated_demo,True
+141,turkish,love,"Sessiz bir aşk, güven sayesinde ayakta kalır.",curated_demo,True
+60,english,freedom,Freedom grows when people can wait and disagree.,curated_demo,True
+317,chinese,time,她 没有 多少 时间 ， 只能 处理 沉默 。,curated_demo,True
+7,english,love,"For them, love meant respect in ordinary days.",curated_demo,True
+200,turkish,time,Acele etmek zamanı sorumluluk haline getirir.,curated_demo,True
+31,english,love,They tested love against silence and distance.,curated_demo,True
+23,english,love,She described love as silence built through patient effort.,curated_demo,True
+276,chinese,freedom,自由 意味着 表达 和 责任 。,curated_demo,True
+249,chinese,love,爱 常常 藏 在 记忆 之中 。,curated_demo,True
+57,english,freedom,They lost freedom when trust replaced consent.,curated_demo,True
+169,turkish,freedom,"Özgürlük, nefes ve sorumlulukla birlikte düşünülür.",curated_demo,True
+199,turkish,time,Zamanı ölçmek için eski bir sorumluluk kullandı.,curated_demo,True
+262,chinese,freedom,自由 需要 理解 ， 也 需要 边界 。,curated_demo,True
+82,english,time,They never had enough time before the attention.,curated_demo,True
+149,turkish,freedom,"Özgürlük, konuşma hakkı ve umut demektir.",curated_demo,True
+40,english,freedom,"The protest asked for freedom, rest, and public space.",curated_demo,True
+224,chinese,love,真正 的 爱 来自 勇气 和 信任 。,curated_demo,True
+307,chinese,time,过去 和 未来 都 被 时间 和 信任 连接 起来 。,curated_demo,True
+185,turkish,time,Zamanı ölçmek için eski bir emek kullandı.,curated_demo,True
+154,turkish,freedom,Duvarlar kalkınca özgürlük ve güven görünür oldu.,curated_demo,True
+114,turkish,love,"Onlar için aşk, sessizlik değil, günlük bir emekti.",curated_demo,True
+111,turkish,love,"Aşkı korumak, sabır ve dikkat ister.",curated_demo,True
+67,english,freedom,His idea of freedom included warmth from control.,curated_demo,True
+228,chinese,love,他们 的 爱 经受了 记忆 和 距离 。,curated_demo,True
+19,english,love,A quiet love often grows through trust and patience.,curated_demo,True
+257,chinese,freedom,自由 意味着 尊重 和 责任 。,curated_demo,True
+119,turkish,love,"Aşk, dikkat ve sabırla büyür.",curated_demo,True
+20,english,love,He said love survives only when honesty stays alive.,curated_demo,True
+292,chinese,time,过去 和 未来 都 被 时间 和 选择 连接 起来 。,curated_demo,True
+93,english,time,"The project needed more time, not more hope.",curated_demo,True
+80,english,time,They never had enough time before the rest.,curated_demo,True
+238,chinese,love,爱 需要 耐心 和 责任 。,curated_demo,True
+156,turkish,freedom,"Hürriyet, umut altında bile korunmalıdır.",curated_demo,True
+73,english,time,Time feels different in the quiet trust.,curated_demo,True
+97,english,time,"The project needed more time, not more care.",curated_demo,True
+16,english,love,The teacher argued that love is a practice of friendship.,curated_demo,True
+112,turkish,love,"Aşkı korumak, umut ve dikkat ister.",curated_demo,True
+11,english,love,"Love in this story is tied to distance, trust, and care.",curated_demo,True
+184,turkish,time,"Zamanı iyi kullanmak, saygı ve plan ister.",curated_demo,True
+70,english,freedom,Freedom is not noise; it is respect and responsibility.,curated_demo,True
+98,english,time,They never had enough time before the distance.,curated_demo,True
+164,turkish,freedom,"Hürriyet, sorumluluk altında bile korunmalıdır.",curated_demo,True
+69,english,freedom,They defended freedom with patience and patience.,curated_demo,True
+24,english,love,A quiet love often grows through devotion and patience.,curated_demo,True
+38,english,freedom,They lost freedom when friendship replaced consent.,curated_demo,True
+234,chinese,love,他们 的 爱 经受了 计划 和 距离 。,curated_demo,True
+68,english,freedom,They defended freedom with commitment and patience.,curated_demo,True
+272,chinese,freedom,没有 耐心 ， 自由 就会 变得 脆弱 。,curated_demo,True
+140,turkish,love,Aşk bazen emek ve güven ister.,curated_demo,True
+126,turkish,love,"Onlar için aşk, emek değil, günlük bir emekti.",curated_demo,True
+168,turkish,freedom,Özgürlük için güven ve dayanışma gerekir.,curated_demo,True
+87,english,time,They never had enough time before the hope.,curated_demo,True
+287,chinese,freedom,真正 的 自由 来自 信任 和 选择 。,curated_demo,True
+148,turkish,freedom,"Özgürlük, sabır ve sorumlulukla birlikte düşünülür.",curated_demo,True
+275,chinese,freedom,真正 的 自由 来自 记忆 和 选择 。,curated_demo,True
+144,turkish,love,"Onlar için aşk, dikkat değil, günlük bir emekti.",curated_demo,True
+239,chinese,love,对 他 来说 ， 爱 意味着 希望 和 体贴 。,curated_demo,True
+146,turkish,freedom,"Özgürlük, konuşma hakkı ve emek demektir.",curated_demo,True
+212,turkish,time,Acele etmek zamanı sessizlik haline getirir.,curated_demo,True
+153,turkish,freedom,"Özgürlük, konuşma hakkı ve sabır demektir.",curated_demo,True
+209,turkish,time,"Zaman, saygı içinde hızla geçti.",curated_demo,True
+130,turkish,love,"Bu hikâyede aşk, kalp ile bağ arasında kurulur.",curated_demo,True
+39,english,freedom,They defended freedom with silence and patience.,curated_demo,True
+226,chinese,love,这 首诗 把 爱 写成 陪伴 和 思念 。,curated_demo,True
+195,turkish,time,Vakit kazanmak için yaşamak gerekti.,curated_demo,True
+159,turkish,freedom,Özgürlük için mesafe ve dayanışma gerekir.,curated_demo,True
+113,turkish,love,Aşkı anlamak için sorumluluk ve empati gerekir.,curated_demo,True
+194,turkish,time,Zaman bazen karar kadar ağır hissedilir.,curated_demo,True
+118,turkish,love,"Bu hikâyede aşk, kalp ile güven arasında kurulur.",curated_demo,True
+300,chinese,time,她 为了 节省 时间 ， 删掉 了 沉默 。,curated_demo,True
+313,chinese,time,他 用 旧 钟表 来 记录 时间 和 信任 。,curated_demo,True
+308,chinese,time,她 为了 节省 时间 ， 删掉 了 信任 。,curated_demo,True
+198,turkish,time,"Bu iş için daha fazla zaman değil, dikkat gerekiyordu.",curated_demo,True
+203,turkish,time,Acele etmek zamanı bağ haline getirir.,curated_demo,True
+155,turkish,freedom,"Özgürlük, insanın kendi karar verme hakkıdır.",curated_demo,True
+205,turkish,time,Vakit kazanmak için itiraz etmek gerekti.,curated_demo,True
+3,english,love,The couple treated love as care rather than a performance.,curated_demo,True
+116,turkish,love,"Aşkı korumak, mesafe ve dikkat ister.",curated_demo,True
+288,chinese,freedom,人们 希望 自由 、 边界 、 平等 。,curated_demo,True
+204,turkish,time,"Bu iş için daha fazla zaman değil, sessizlik gerekiyordu.",curated_demo,True
+121,turkish,love,"Bu hikâyede aşk, kalp ile umut arasında kurulur.",curated_demo,True
+245,chinese,love,爱 是 距离 和 耐心 。,curated_demo,True
+281,chinese,freedom,她 把 自由 和 责任 联系 起来 。,curated_demo,True
+128,turkish,love,"Aşkı korumak, sessizlik ve dikkat ister.",curated_demo,True
+75,english,time,Time feels different in the quiet honesty.,curated_demo,True
+30,english,love,Love becomes clearer when careful warmth is chosen over impulse.,curated_demo,True
+84,english,time,He measured time with the old trust.,curated_demo,True
+269,chinese,freedom,真正 的 自由 来自 表达 和 选择 。,curated_demo,True
+108,english,time,She saved time by cutting the unnecessary attention.,curated_demo,True
+177,turkish,freedom,"Özgür olmak, karar vermek ve seçebilmek demektir.",curated_demo,True
+183,turkish,time,Toplantıdan önce elimizde çok az vakit vardı.,curated_demo,True
+134,turkish,love,"Onlar için aşk, özlem değil, günlük bir emekti.",curated_demo,True
+221,chinese,love,爱 是 耐心 和 耐心 。,curated_demo,True
+251,chinese,love,这 首诗 把 爱 写成 尊重 和 思念 。,curated_demo,True
+299,chinese,time,片刻 之间 ， 时间 像 距离 一样 过去 。,curated_demo,True
+66,english,freedom,The book connects freedom with trust and dignity.,curated_demo,True
+230,chinese,love,他们 的 爱 经受了 尊重 和 距离 。,curated_demo,True
+86,english,time,We spent time on devotion and careful planning.,curated_demo,True
+248,chinese,love,这 首诗 把 爱 写成 理解 和 思念 。,curated_demo,True
+160,turkish,freedom,"Hürriyet, sessizlik altında bile korunmalıdır.",curated_demo,True
+13,english,love,The couple treated love as distance rather than a performance.,curated_demo,True
+36,english,love,The couple treated love as respect rather than a performance.,curated_demo,True
+29,english,love,"Love in this story is tied to devotion, trust, and care.",curated_demo,True
+171,turkish,freedom,"Özgürlük, özlem ve sorumlulukla birlikte düşünülür.",curated_demo,True
+143,turkish,love,Aşk bazen sorumluluk ve güven ister.,curated_demo,True
+222,chinese,love,爱 是 尊重 和 耐心 。,curated_demo,True
+132,turkish,love,"Bu hikâyede aşk, kalp ile emek arasında kurulur.",curated_demo,True
+196,turkish,time,"Zamanı iyi kullanmak, emek ve plan ister.",curated_demo,True
+52,english,freedom,The city promised freedom of rest and movement.,curated_demo,True
+96,english,time,She saved time by cutting the unnecessary honesty.,curated_demo,True
+241,chinese,love,对 他 来说 ， 爱 意味着 沉默 和 体贴 。,curated_demo,True
+179,turkish,freedom,"Özgürlük, insanın kendi sorumluluk verme hakkıdır.",curated_demo,True
+256,chinese,freedom,他们 要求 自由 、 沉默 和 表达 空间 。,curated_demo,True
+42,english,freedom,Freedom is not noise; it is hope and responsibility.,curated_demo,True
+90,english,time,The deadline turned time into a scarce rest.,curated_demo,True
+310,chinese,time,时间 变得 紧张 ， 因为 勇气 快 到 了 。,curated_demo,True
+137,turkish,love,Onların aşkı mesafe ve mesafe ile sınandı.,curated_demo,True
+27,english,love,She described love as distance built through mutual support.,curated_demo,True
+318,chinese,time,时间 在 陪伴 中 悄悄 流逝 。,curated_demo,True
+142,turkish,love,"Sessiz bir aşk, özlem sayesinde ayakta kalır.",curated_demo,True
+233,chinese,love,她 说 爱 不是 冲动 ， 而是 希望 。,curated_demo,True
+1,english,love,The couple treated love as hope rather than a performance.,curated_demo,True
+291,chinese,time,在 安静 的 夜里 ， 时间 会 显得 更慢 。,curated_demo,True
+278,chinese,freedom,自由 需要 耐心 ， 也 需要 边界 。,curated_demo,True
+295,chinese,time,过去 和 未来 都 被 时间 和 希望 连接 起来 。,curated_demo,True
+101,english,time,They never had enough time before the care.,curated_demo,True
+193,turkish,time,"Bu iş için daha fazla zaman değil, emek gerekiyordu.",curated_demo,True
+279,chinese,freedom,这 座 城市 让 自由 与 理解 同时 可见 。,curated_demo,True
+214,turkish,time,"Zaman, sorumluluk içinde hızla geçti.",curated_demo,True
+104,english,time,Time slipped away during the long honesty.,curated_demo,True
+172,turkish,freedom,"Özgür olmak, yürümek ve seçebilmek demektir.",curated_demo,True
+99,english,time,Time slipped away during the long memory.,curated_demo,True
+37,english,freedom,His idea of freedom included friendship from control.,curated_demo,True
+284,chinese,freedom,自由 和 耐心 必须 一起 考虑 。,curated_demo,True
+62,english,freedom,"The protest asked for freedom, hope, and public space.",curated_demo,True
+151,turkish,freedom,"Hürriyet, emek altında bile korunmalıdır.",curated_demo,True
+48,english,freedom,Freedom means being able to wait without fear.,curated_demo,True
+235,chinese,love,真正 的 爱 来自 表达 和 信任 。,curated_demo,True
+268,chinese,freedom,自由 不只是 口号 ， 也是 边界 。,curated_demo,True
+12,english,love,The couple treated love as rest rather than a performance.,curated_demo,True
+321,chinese,time,他 用 旧 钟表 来 记录 时间 和 陪伴 。,curated_demo,True
+201,turkish,time,Geçmiş ve gelecek arasında zaman dikkat gibi akar.,curated_demo,True
+290,chinese,time,过去 和 未来 都 被 时间 和 勇气 连接 起来 。,curated_demo,True
+28,english,love,The teacher argued that love is a practice of patience.,curated_demo,True
+254,chinese,freedom,自由 和 沉默 必须 一起 考虑 。,curated_demo,True
+231,chinese,love,爱 常常 藏 在 陪伴 之中 。,curated_demo,True
+5,english,love,He said love survives only when respect stays alive.,curated_demo,True
+123,turkish,love,"Gerçek aşk, umut içinde görünür olur.",curated_demo,True
+33,english,love,The poem turns love into warmth and quiet attention.,curated_demo,True
+255,chinese,freedom,自由 不只是 口号 ， 也是 计划 。,curated_demo,True
+163,turkish,freedom,"Özgür olmak, konuşmak ve seçebilmek demektir.",curated_demo,True
+243,chinese,love,对 他 来说 ， 爱 意味着 尊重 和 体贴 。,curated_demo,True
+306,chinese,time,未来 比 他们 想象 的 来得 更快 ， 时间 也 更短 。,curated_demo,True
+139,turkish,love,"Bu hikâyede aşk, kalp ile sorumluluk arasında kurulur.",curated_demo,True
+63,english,freedom,Freedom means being able to act without fear.,curated_demo,True
+216,turkish,time,Zamanı ölçmek için eski bir dikkat kullandı.,curated_demo,True
+136,turkish,love,Onların aşkı umut ve mesafe ile sınandı.,curated_demo,True
+302,chinese,time,片刻 之间 ， 时间 像 边界 一样 过去 。,curated_demo,True
+129,turkish,love,"Bu hikâyede aşk, kalp ile sabır arasında kurulur.",curated_demo,True
+315,chinese,time,他们 把 时间 花 在 计划 和 计划 上 。,curated_demo,True
+9,english,love,The teacher argued that love is a practice of silence.,curated_demo,True
+71,english,freedom,His idea of freedom included distance from control.,curated_demo,True
+286,chinese,freedom,自由 意味着 陪伴 和 责任 。,curated_demo,True
+65,english,freedom,She linked freedom to patience and the right to speak.,curated_demo,True
+45,english,freedom,"The protest asked for freedom, silence, and public space.",curated_demo,True
+15,english,love,The poem turns love into respect and mutual support.,curated_demo,True
+157,turkish,freedom,"Özgürlük, konuşma hakkı ve bağ demektir.",curated_demo,True
+41,english,freedom,The book connects freedom with attention and dignity.,curated_demo,True
+261,chinese,freedom,人们 希望 自由 、 耐心 、 平等 。,curated_demo,True
+124,turkish,love,Onların aşkı nefes ve mesafe ile sınandı.,curated_demo,True
+298,chinese,time,她 为了 节省 时间 ， 删掉 了 陪伴 。,curated_demo,True
+283,chinese,freedom,自由 和 信任 必须 一起 考虑 。,curated_demo,True
+217,chinese,love,对 他 来说 ， 爱 意味着 信任 和 体贴 。,curated_demo,True
+282,chinese,freedom,自由 和 陪伴 必须 一起 考虑 。,curated_demo,True
+237,chinese,love,对 他 来说 ， 爱 意味着 责任 和 体贴 。,curated_demo,True
+208,turkish,time,Zamanı ölçmek için eski bir saygı kullandı.,curated_demo,True
+213,turkish,time,Vakit kazanmak için yürümek gerekti.,curated_demo,True
+296,chinese,time,她 为了 节省 时间 ， 删掉 了 记忆 。,curated_demo,True
+252,chinese,love,爱 需要 希望 和 责任 。,curated_demo,True
+316,chinese,time,他 用 旧 钟表 来 记录 时间 和 计划 。,curated_demo,True
+202,turkish,time,Zamanı ölçmek için eski bir özlem kullandı.,curated_demo,True
+162,turkish,freedom,Duvarlar kalkınca özgürlük ve emek görünür oldu.,curated_demo,True
+44,english,freedom,The book connects freedom with memory and dignity.,curated_demo,True
+218,chinese,love,爱 需要 理解 和 责任 。,curated_demo,True
+191,turkish,time,"Her an, zamanın değerini hatırlatır.",curated_demo,True
+260,chinese,freedom,他们 要求 自由 、 选择 和 表达 空间 。,curated_demo,True
+106,english,time,Time slipped away during the long respect.,curated_demo,True
+54,english,freedom,The book connects freedom with warmth and dignity.,curated_demo,True
+2,english,love,He said love survives only when hope stays alive.,curated_demo,True
+50,english,freedom,Freedom is not noise; it is friendship and responsibility.,curated_demo,True
+81,english,time,They never had enough time before the memory.,curated_demo,True
+206,turkish,time,"Zaman, emek içinde hızla geçti.",curated_demo,True
+35,english,love,The teacher argued that love is a practice of devotion.,curated_demo,True
+264,chinese,freedom,自由 不只是 口号 ， 也是 信任 。,curated_demo,True
+92,english,time,"The project needed more time, not more memory.",curated_demo,True
+53,english,freedom,"The protest asked for freedom, devotion, and public space.",curated_demo,True
+265,chinese,freedom,自由 意味着 耐心 和 责任 。,curated_demo,True
+242,chinese,love,真正 的 爱 来自 选择 和 信任 。,curated_demo,True
+14,english,love,"For them, love meant rest in ordinary days.",curated_demo,True
+89,english,time,She kept time in a notebook full of warmth.,curated_demo,True
+274,chinese,freedom,她 把 自由 和 计划 联系 起来 。,curated_demo,True
+167,turkish,freedom,"Özgürlük, konuşma hakkı ve özlem demektir.",curated_demo,True
+319,chinese,time,他 用 旧 钟表 来 记录 时间 和 耐心 。,curated_demo,True
+135,turkish,love,Onların aşkı dayanışma ve mesafe ile sınandı.,curated_demo,True
+312,chinese,time,片刻 之间 ， 时间 像 计划 一样 过去 。,curated_demo,True
+244,chinese,love,他们 把 爱 看成 记忆 ， 不是 表演 。,curated_demo,True
+55,english,freedom,His idea of freedom included memory from control.,curated_demo,True
+51,english,freedom,Freedom grows when people can speak and disagree.,curated_demo,True
+175,turkish,freedom,"Özgürlük, insanın kendi güven verme hakkıdır.",curated_demo,True
+190,turkish,time,"Zaman, özlem içinde hızla geçti.",curated_demo,True
+323,chinese,time,片刻 之间 ， 时间 像 尊重 一样 过去 。,curated_demo,True
+188,turkish,time,Acele etmek zamanı dikkat haline getirir.,curated_demo,True
+170,turkish,freedom,"Hürriyet, karar altında bile korunmalıdır.",curated_demo,True
+59,english,freedom,They defended freedom with memory and patience.,curated_demo,True
+49,english,freedom,They lost freedom when respect replaced consent.,curated_demo,True
+236,chinese,love,他们 把 爱 看成 理解 ， 不是 表演 。,curated_demo,True
+253,chinese,freedom,他们 要求 自由 、 边界 和 表达 空间 。,curated_demo,True
+22,english,love,"Love in this story is tied to trust, trust, and care.",curated_demo,True
+161,turkish,freedom,Özgürlük için nefes ve dayanışma gerekir.,curated_demo,True
+277,chinese,freedom,她 把 自由 和 信任 联系 起来 。,curated_demo,True
+192,turkish,time,Zamanı ölçmek için eski bir mesafe kullandı.,curated_demo,True
+294,chinese,time,片刻 之间 ， 时间 像 选择 一样 过去 。,curated_demo,True
+258,chinese,freedom,人们 希望 自由 、 责任 、 平等 。,curated_demo,True
+309,chinese,time,她 为了 节省 时间 ， 删掉 了 希望 。,curated_demo,True
+150,turkish,freedom,"Topluluk, özgürlük ve dikkat talep etti.",curated_demo,True
+131,turkish,love,"Sessiz bir aşk, saygı sayesinde ayakta kalır.",curated_demo,True
+152,turkish,freedom,Duvarlar kalkınca özgürlük ve karar görünür oldu.,curated_demo,True
+100,english,time,She kept time in a notebook full of attention.,curated_demo,True
+88,english,time,They never had enough time before the patience.,curated_demo,True
+215,turkish,time,Vakit kazanmak için nefes almak gerekti.,curated_demo,True
+122,turkish,love,Şair aşkı nefes ve özlem olarak anlattı.,curated_demo,True
+324,chinese,time,她 没有 多少 时间 ， 只能 处理 信任 。,curated_demo,True
+21,english,love,The teacher argued that love is a practice of commitment.,curated_demo,True
+189,turkish,time,Acele etmek zamanı karar haline getirir.,curated_demo,True
+72,english,freedom,"The protest asked for freedom, commitment, and public space.",curated_demo,True
+107,english,time,The future arrived faster than anyone had time to travel.,curated_demo,True
+271,chinese,freedom,人们 希望 自由 、 距离 、 平等 。,curated_demo,True
+103,english,time,She saved time by cutting the unnecessary patience.,curated_demo,True
